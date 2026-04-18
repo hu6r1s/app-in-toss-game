@@ -1,0 +1,16 @@
+{
+  "name": "app-in-toss",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:palette-stack": "npm run dev --workspace @app-in-toss/palette-stack",
+    "build:palette-stack": "npm run build --workspace @app-in-toss/palette-stack",
+    "typecheck:palette-stack": "npm run typecheck --workspace @app-in-toss/palette-stack",
+    "dev:vault-breaker": "npm run dev --workspace @app-in-toss/vault-breaker",
+    "build:vault-breaker": "npm run build --workspace @app-in-toss/vault-breaker",
+    "typecheck:vault-breaker": "npm run typecheck --workspace @app-in-toss/vault-breaker"
+  }
+}

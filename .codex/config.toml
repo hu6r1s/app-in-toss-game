@@ -1,0 +1,6 @@
+#:schema https://developers.openai.com/codex/config-schema.json
+
+[mcp_servers.apps-in-toss]
+command = "ax"
+args = ["mcp", "start"]
+enabled = true

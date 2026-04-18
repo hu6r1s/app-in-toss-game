@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --night-950: #04111f;
+  --night-900: #0a1c2f;
+  --panel: rgba(8, 22, 37, 0.78);
+  --panel-strong: rgba(5, 15, 26, 0.92);
+  --line: rgba(139, 255, 228, 0.18);
+  --ink: #effcf7;
+  --muted: #9bb5bf;
+  --mint: #22d3b6;
+  --gold: #ffc857;
+  --danger: #ff7b8b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background:
+    radial-gradient(circle at top, rgba(55, 230, 197, 0.14), transparent 34%),
+    radial-gradient(circle at 85% 10%, rgba(255, 200, 87, 0.12), transparent 22%),
+    linear-gradient(180deg, #07111d 0%, #061421 40%, #030914 100%);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 15% 15%, rgba(34, 211, 182, 0.18), transparent 18%),
+    radial-gradient(circle at 80% 0%, rgba(255, 200, 87, 0.1), transparent 20%),
+    radial-gradient(circle at 50% 100%, rgba(19, 63, 93, 0.46), transparent 40%),
+    linear-gradient(180deg, #04111f 0%, #071a2e 55%, #030812 100%);
+  font-family: "Sora", "Pretendard", "Avenir Next", "Segoe UI", sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+@keyframes vault-pulse {
+  0%,
+  100% {
+    transform: scale(0.98);
+    box-shadow: 0 0 0 0 rgba(34, 211, 182, 0.18);
+  }
+
+  50% {
+    transform: scale(1.02);
+    box-shadow: 0 0 0 18px rgba(34, 211, 182, 0);
+  }
+}
+
+@keyframes drift {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  100% {
+    background-position: 100% 50%;
+  }
+}

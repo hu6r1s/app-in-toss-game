@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --bg-top: #fff3dd;
+  --bg-bottom: #ffcf9a;
+  --panel: rgba(10, 24, 35, 0.88);
+  --panel-soft: rgba(18, 37, 53, 0.72);
+  --ink: #fff8ef;
+  --muted: #cbd4dc;
+  --accent: #ff7a18;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background:
+    radial-gradient(circle at top, rgba(255, 255, 255, 0.6), transparent 35%),
+    linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.24), transparent 22%),
+    radial-gradient(circle at bottom right, rgba(255, 148, 74, 0.28), transparent 28%),
+    linear-gradient(180deg, #261406 0%, #1a2732 34%, #09131b 100%);
+  font-family: "Avenir Next", "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
